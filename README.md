@@ -1,8 +1,8 @@
 <!-- Personaliza: cambia "[Your Name]" y los enlaces sociales si quieres. -->
 
-## Hi, I'm [Your Name] 👋
+## Hi, I'm Oscar Cejudo 👋
 
-**AI / Data Engineer** — I build LLM-powered applications and data pipelines: AI agents, news aggregation, dashboards and MLOps.
+**AI Strategist / AI Architect / Data and AI Engineer** — I build LLM-powered applications and data pipelines: AI agents, news aggregation, dashboards and MLOps.
 
 - 🤖 **Applied AI / LLMs** — AI agents & assistants, RAG, model integration (Flowise, n8n, Gemini)
 - 📊 **Data Engineering & MLOps** — data pipelines, containerization (Docker), model deployment
