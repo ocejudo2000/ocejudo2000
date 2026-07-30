@@ -1,12 +1,18 @@
 <!-- Personaliza: cambia "[Your Name]" y los enlaces sociales si quieres. -->
 
-## Hi, I'm Oscar Cejudo 👋
+## Hi, I'm [Your Name] 👋
 
-**AI Strategist/Architect/Data Engineer and ** — I build LLM-powered applications and data pipelines: AI agents, news aggregation, dashboards and MLOps.
+**AI / Data Engineer** — I build LLM-powered applications and data pipelines: AI agents, news aggregation, dashboards and MLOps.
 
 - 🤖 **Applied AI / LLMs** — AI agents & assistants, RAG, model integration (Flowise, n8n, Gemini)
 - 📊 **Data Engineering & MLOps** — data pipelines, containerization (Docker), model deployment
 - 🐍 **Core stack** — Python · Pandas · Streamlit · FastAPI · Docker · REST APIs
+
+### AI tooling & agentic development
+Hands-on with modern AI coding tools and agentic workflows:
+
+- 🛠️ **Tools** — Anthropic suite (Claude Code / Claude API), Antigravity, Kiro, Codex
+- 🧩 **Agentic features** — authoring custom **Skills**, building & integrating **MCP servers**, tool use / function calling, and orchestrating multi-step agent workflows
 
 ### Featured projects
 - **[ai-news-aggregator](https://github.com/ocejudo2000/ai-news-aggregator)** — AI-powered news aggregation
